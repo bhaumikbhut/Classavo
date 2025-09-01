@@ -1,0 +1,26 @@
+{
+  "name": "classavo-cypress-tests",
+  "version": "1.0.0",
+  "description": "Cypress test suite for Classavo student flow - take-home assignment",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:headed": "cypress run --headed",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "@cypress/grep": "^4.0.1",
+    "cypress": "^13.6.0",
+    "cypress-real-events": "^1.14.0"
+  },
+  "keywords": [
+    "cypress",
+    "testing",
+    "e2e",
+    "classavo"
+  ],
+  "author": "QA Engineer",
+  "license": "MIT"
+}

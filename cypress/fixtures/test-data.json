@@ -1,0 +1,106 @@
+{
+  "users": {
+    "validStudent": {
+      "email": "student@test.com",
+      "password": "SecurePass123!",
+      "firstName": "Test",
+      "lastName": "Student"
+    },
+    "unverifiedStudent": {
+      "email": "unverified@test.com",
+      "password": "SecurePass123!",
+      "firstName": "Unverified",
+      "lastName": "Student"
+    },
+    "enrolledStudent": {
+      "email": "enrolled@test.com",
+      "password": "SecurePass123!",
+      "firstName": "Already",
+      "lastName": "Enrolled"
+    }
+  },
+  "courses": {
+    "validCourse": {
+      "code": "MATH101",
+      "password": "coursepass123",
+      "title": "Introduction to Mathematics",
+      "description": "Basic mathematics course for beginners",
+      "instructor": "Dr. Smith",
+      "capacity": 25,
+      "enrolled": 15
+    },
+    "fullCourse": {
+      "code": "PHYS201",
+      "password": "physicspass",
+      "title": "Advanced Physics",
+      "description": "Advanced physics concepts",
+      "instructor": "Dr. Johnson",
+      "capacity": 20,
+      "enrolled": 20
+    },
+    "invalidCourse": {
+      "code": "INVALID123",
+      "password": "wrongpass"
+    }
+  },
+  "apiResponses": {
+    "loginSuccess": {
+      "token": "mock-jwt-token-12345",
+      "user": {
+        "id": 1,
+        "email": "student@test.com",
+        "first_name": "Test",
+        "last_name": "Student",
+        "is_email_verified": true
+      }
+    },
+    "courseJoinSuccess": {
+      "course": {
+        "id": "MATH101",
+        "title": "Introduction to Mathematics",
+        "description": "Basic mathematics course for beginners",
+        "instructor": "Dr. Smith"
+      },
+      "enrollment": {
+        "id": 1,
+        "enrolled_at": "2024-01-15T10:00:00Z",
+        "status": "active"
+      }
+    },
+    "errors": {
+      "invalidCourseCode": {
+        "error": "Course not found",
+        "code": "COURSE_NOT_FOUND"
+      },
+      "invalidPassword": {
+        "error": "Invalid course password",
+        "code": "INVALID_PASSWORD"
+      },
+      "courseFull": {
+        "error": "Course is at maximum capacity",
+        "code": "COURSE_FULL"
+      },
+      "alreadyEnrolled": {
+        "error": "You are already enrolled in this course",
+        "code": "ALREADY_ENROLLED"
+      },
+      "emailNotVerified": {
+        "error": "Please verify your email before joining courses",
+        "code": "EMAIL_NOT_VERIFIED"
+      }
+    }
+  },
+  "testScenarios": {
+    "performance": {
+      "slowNetworkDelay": 5000,
+      "timeoutDelay": 15000
+    },
+    "validation": {
+      "requiredFields": ["course-code", "course-password"],
+      "maxLengths": {
+        "courseCode": 10,
+        "coursePassword": 50
+      }
+    }
+  }
+} 
